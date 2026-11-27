@@ -26,3 +26,4 @@ $lang['fetchsize']               = 'Maximum size (bytes) an export may download 
 $lang['usestyles']               = 'You can give a comma separated list of plugins of which the <code>style.css</code> or <code>screen.css</code> should be used for PDF generation. By default only <code>print.css</code> and <code>pdf.css</code> are used.';
 $lang['qrcodescale']             = 'Size scaling of the embedded QR code. Empty or <code>0</code> to disable.';
 $lang['showexportbutton']        = 'Show PDF export button (only when supported by your template)';
+$lang['showexporttemplate']      = 'Show PDF export template selection';

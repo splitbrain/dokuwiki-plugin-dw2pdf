@@ -16,3 +16,4 @@ $meta['fetchsize']        = array('numeric');
 $meta['usestyles']        = array('string');
 $meta['qrcodescale']       = array('string', '_pattern' => '/^(|\d+(\.\d+)?)$/');
 $meta['showexportbutton'] = array('onoff');
+$meta['showexporttemplate'] = array('onoff');
