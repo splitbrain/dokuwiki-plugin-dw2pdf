@@ -3,6 +3,7 @@
 /**
  * @license    GPL 2 (http://www.gnu.org/licenses/gpl.html)
  *
+ * @author Alexander Mistretta <misr@zhaw.ch>
  * @author andreash <aeheil@gmail.com>
  * @author Hella <hella.breitkopf@gmail.com>
  * @author Markus <mosesmami0@gmail.com>
@@ -20,11 +21,13 @@ $lang['toc']                   = 'Hinzufügen eines automatisch generierten Inha
 $lang['toclevels']             = 'Oberste Ebene und maximale Tiefe des Inhaltsverzeichnisses. Standardmäßig werden die Werte aus der Wiki-Konfiguration <a href="#config___toptoclevel">toptoclevel</a> und <a href="#config___maxtoclevel">maxtoclevel</a> benutzt. Format: <code><i>&lt;top&gt;</i>-<i>&lt;max&gt;</i></code>';
 $lang['headernumber']          = 'Nummerierung bei Überschriften einschalten';
 $lang['maxbookmarks']          = 'Bis zu welcher Tiefe werden Lesezeichen angezeigt? (0=keine, 5=alle)';
+$lang['watermark']             = 'Optionales Wasserzeichen, welches auf jeder Seite gezeigt wird (z.B. "VERTRAULICH")';
 $lang['template']              = 'Welches Template soll zur Formatierung der PDFs verwendet werden?';
 $lang['output']                = 'Wie soll das PDF angezeigt werden?';
 $lang['output_o_browser']      = 'Im Browser anzeigen';
 $lang['output_o_file']         = 'PDF herunterladen';
 $lang['usecache']              = 'Sollen PDFs zwischengespeichert werden? Eingebettete Grafiken werden dann nicht hinsichtlich ihrer Zugriffsberechtigungen geprüft (sicherheitskritische Option). ';
+$lang['fetchsize']             = 'Maximale Größe (in Bytes), die ein Export pro externer Datei, z. B. einem Bild oder einer Schriftart, herunterladen darf. Der Wert <code>0</code> deaktiviert den Download; diese Dateien fehlen dann in der PDF-Datei.';
 $lang['usestyles']             = 'Hier können komma-separiert Plugins angegeben werden, von denen die <code>style.css</code> oder <code>screen.css</code> für die PDF-Generierung verwendet werden sollen. Als Standard wird nur die <code>print.css</code> und <code>pdf.css</code> verwendet.';
 $lang['qrcodescale']           = 'Größenanpassung des eingebetteten QR-Codes. Leer lassen oder <code>0</code> eingeben, um sie zu deaktivieren.';
 $lang['showexportbutton']      = 'Zeige PDF Export Button (nur wenn vom Template unterstützt)';
