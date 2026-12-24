@@ -21,3 +21,4 @@ $lang['output_o_file']         = 'Snimi PDF u datoteku';
 $lang['usecache']              = 'Da li će PDF-ovi bit priručno pohranjeni ? Tada neće biti provjeravana autorizacija na ubačene slike. Onemogućite ako je to sigurnosni problem.';
 $lang['usestyles']             = 'Navedite zarezom odvojenu listu dodataka čiji <code>style.css</code> ili <code>screen.css</code> će biti korišteni pri kreiranju PDF-a. Podrazumjevano se koriste samo <code>print.css</code> i <code>pdf.css</code>.';
 $lang['showexportbutton']      = 'Prikaži Ispis u PDF dugme (samo ako je podržano od strane DokuWiki predloška)';
+$lang['showcitation']          = 'Prikaži citiranje na kraju datoteke';

@@ -22,3 +22,4 @@ $lang['output_o_file']         = 'Download PDF\'en';
 $lang['usecache']              = 'Skal PDF\'er cachelagres? Indlejrede billeder bliver ikke kontrolleret af ACL, deaktiver hvis det er et sikkerhedsproblem for dig.';
 $lang['usestyles']             = 'Du kan angive en kommasepareret liste over plugins hvor <code>style.css</code> eller <code>screen.css</code> skal benyttes til generering af PDF.';
 $lang['showexportbutton']      = 'Vis PDF eksportknap (kun hvis det er supporteret af din skabelon)';
+$lang['showcitation']          = 'Vis kildehenvisning i slutningen af filen';

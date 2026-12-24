@@ -17,3 +17,4 @@ $lang['output_o_file']         = 'PDF-letöltése';
 $lang['usecache']              = 'Gyorsítótárazzuk a PDF-et? A beágyazott képek hozzáférési jogosultságai nem kerülnek ellenőrzésre, ezért ne engedélyezzük, ha ez biztonsági problémát okozna.)';
 $lang['usestyles']             = 'Megadhatjuk azon bővítmények vesszővel elválasztott listáját, amelyek <code>style.css</code> vagy <code>screen.css</code> fájljait kívánjuk használni a PDF-készítéshez. Alapértelmezés szerint csak a <code>print.css</code> és a <code>pdf.css</code> fájlok kerülnek felhasználásra.';
 $lang['showexportbutton']      = 'PDF-exportálás gomb megjelenítése (csak ha a sablonunk támogatja és az engedélyezett sablonok listáján szerepel)';
+$lang['showcitation']          = 'Idézet megjelenítése a fájl végén';

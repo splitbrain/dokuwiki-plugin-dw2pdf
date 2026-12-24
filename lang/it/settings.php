@@ -17,3 +17,4 @@ $lang['output_o_file']         = 'Documento da scaricare';
 $lang['usecache']              = 'Abilitare la cache per i PDF? Le ACL per le immagini incluse non saranno controllate, disabilitare se ci sono problemi di sicurezza.';
 $lang['usestyles']             = 'Puoi fornire degli elenchi separati da virgola per cui  <code>style.css</code> oppure <code>screen.css</code> devono essere usati per generare i PDF. Per default solo <code>print.css</code> e <code>pdf.css</code> sono utilizzati.';
 $lang['showexportbutton']      = 'Mostra il pulsante esporta PDF (solo se supportato dal modello in uso)';
+$lang['showcitation']          = 'Mostra la citazione alla fine del file';

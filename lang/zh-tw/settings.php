@@ -24,3 +24,4 @@ $lang['usecache']              = '是否應將PDF檔案快取？若啟用此功�
 $lang['usestyles']             = '您可以提供以逗號分隔的插件清單，其中應使用 <code>style.css</code> 或 <code>screen.css</code> 進行 PDF 生成。預設僅使用 <code>print.css</code> 和 <code>pdf.css</code>。';
 $lang['qrcodescale']           = '嵌入式QR碼的尺寸縮放。若為空值或<code>0</code>則停用此功能。';
 $lang['showexportbutton']      = '顯示輸出PDF按鈕 (只在模板支援時才顯示)';
+$lang['showcitation']          = '在檔案末尾顯示引用';

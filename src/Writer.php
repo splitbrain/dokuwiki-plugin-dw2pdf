@@ -30,6 +30,9 @@ class Writer
     /** @var bool Are we debugging? */
     protected bool $debug = false;
 
+    /** @var bool Has citation enabled to be shown? */
+    protected bool $citation = true;
+
     /** @var string Store HTML when debugging */
     protected string $debugHTML = '';
 
@@ -45,6 +48,7 @@ class Writer
         $this->template = $template;
         $this->styles = $styles;
         $this->debug = $config->isDebugEnabled();
+        $this->citation = $config->hasCitationEnabled();
         $this->headings = new HeadingResolver($config);
     }
 
@@ -99,10 +103,12 @@ class Writer
         $this->conditionalPageBreak();
         $this->write($html, HTMLParserMode::HTML_BODY, false, false);
 
-        // add citation box if any
-        $cite = $this->template->getHTML('citation');
-        if ($cite) {
-            $this->write($cite, HTMLParserMode::HTML_BODY, false, false);
+        // Add citation box if enabled and not empty
+        if ($this->citation) {
+            $cite = $this->template->getHTML('citation');
+            if ($cite) {
+                $this->write($cite, HTMLParserMode::HTML_BODY, false, false);
+            }
         }
 
         $this->breakAfterMe();

@@ -23,3 +23,4 @@ $lang['output_o_file']         = 'Tải về PDF';
 $lang['usecache']              = 'PDF có nên được lưu trữ?  Sau đó, hình ảnh nhúng sẽ không được ACL kiểm tra, vô hiệu hóa nếu đó là vấn đề bảo mật cho bạn.';
 $lang['usestyles']             = 'Bạn có thể đưa ra một danh sách các plugin được phân tách bằng dấu phẩy của <code>style.css</code> hoặc <code>screen.css</code> nên được sử dụng để tạo PDF.  Theo mặc định chỉ có <code>print.css</code> và <code>pdf.css</code> được sử dụng';
 $lang['showexportbutton']      = 'Hiển thị nút xuất PDF (chỉ khi được hỗ trợ bởi chủ đề của bạn)';
+$lang['showcitation']          = 'Hiển thị trích dẫn ở cuối tệp';

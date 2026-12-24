@@ -28,3 +28,4 @@ $lang['usecache']              = 'Sollen PDFs zwischengespeichert werden? Eingeb
 $lang['usestyles']             = 'Hier können komma-separiert Plugins angegeben werden, von denen die <code>style.css</code> oder <code>screen.css</code> für die PDF-Generierung verwendet werden sollen. Als Standard wird nur die <code>print.css</code> und <code>pdf.css</code> verwendet.';
 $lang['qrcodescale']           = 'Größenanpassung des eingebetteten QR-Codes. Leer lassen oder <code>0</code> eingeben, um sie zu deaktivieren.';
 $lang['showexportbutton']      = 'Zeige PDF Export Button (nur wenn vom Template unterstützt)';
+$lang['showcitation']          = 'Quellenangabe am Ende der Datei anzeigen';

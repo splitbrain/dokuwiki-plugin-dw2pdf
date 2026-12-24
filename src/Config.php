@@ -42,6 +42,8 @@ class Config
     protected float $qrCodeScale = 0.0;
     #[FromConfig('output'), FromInput('outputTarget')]
     protected string $outputTarget = 'file';
+    #[FromConfig('showcitation'), FromInput('showcitation')]
+    protected bool $hasCitation = true;
 
     // Collector-specific request data
     #[FromConfig, FromInput('book_title')]
@@ -266,6 +268,16 @@ class Config
     public function getOutputTarget(): string
     {
         return $this->outputTarget;
+    }
+
+    /**
+     * Check whether show citation is enabled
+     *
+     * @return bool
+     */
+    public function hasCitationEnabled(): bool
+    {
+        return $this->hasCitation;
     }
 
     /**

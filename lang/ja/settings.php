@@ -25,3 +25,4 @@ $lang['usecache']              = 'PDF をキャッシュしますか？埋込み
 $lang['usestyles']             = 'PDF 作成で使用する <code>style.css</code> や <code>screen.css</code> のカンマ区切り一覧。デフォルトでは <code>print.css</code> と <code>pdf.css</code> だけを使用します。';
 $lang['qrcodescale']           = '挿入されたQRコードの大きさ調整を有効にします。空白または<code>0</code>で無効';
 $lang['showexportbutton']      = 'PDF 出力ボタンを表示する（テンプレートが対応してる場合のみ）';
+$lang['showcitation']          = 'ファイルの末尾に引用を表示する';

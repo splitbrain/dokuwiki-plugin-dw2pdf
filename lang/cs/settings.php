@@ -25,3 +25,4 @@ $lang['usecache']              = 'Měly by se soubory PDF ukládat do mezipamět
 $lang['usestyles']             = 'Můžete zadat seznam zásuvných modulů oddělených čárkou, z nichž budou styly <code>style.css</code> nebo <code>screen.css</code> použity pro vytvoření PDF. Ve výchozím nastavení jsou použity pouze <code>print.css</code> a <code>pdf.css</code>.';
 $lang['qrcodescale']           = 'Měřítko velikosti vloženého kódu QR. Ponechte prázdně nebo vložte <code>0</code> pro vypnutí.';
 $lang['showexportbutton']      = 'Zobrazit tlačítko pro export do formátu PDF (pouze pokud je podporováno vaší šablonou vzhledu)';
+$lang['showcitation']          = 'Zobrazit citaci na konci souboru';

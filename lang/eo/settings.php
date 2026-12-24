@@ -21,3 +21,4 @@ $lang['output_o_file']         = 'Elŝuti la PDF-on';
 $lang['usecache']              = 'Ĉu kaŝmemori PDF-ojn? Enmetitaj bildoj ne estos alirkontrolataj; malebligu, se tio estas sekurecrisko por vi.';
 $lang['usestyles']             = 'Komo-disigita listo de kromaĵoj, kies <code>style.css</code> aŭ <code>screen.css</code> estu uzataj por PDF-kreado. Defaŭlte ajna <code>print.css</code> kaj <code>pdf.css</code> estas uzataj.';
 $lang['showexportbutton']      = 'Montri butonon por PDF-eksportado (nur se ebligita de via ŝablono)';
+$lang['showcitation']          = 'Montri citaĵon ĉe la fino de la dosiero';
