@@ -30,3 +30,4 @@ $lang['usecache']              = 'Mettre les PDF en cache ? Les images incluses 
 $lang['usestyles']             = 'Vous pouvez préciser une liste d\'extensions dont les fichiers <code>style.css</code> ou <code>screen.css</code> doivent être utilisés pour générer les PDF. Par défaut,  seuls les fichiers  <code>print.css</code> et <code>pdf.css</code> sont utilisés.';
 $lang['qrcodescale']           = 'Mise à l\'échelle de la taille du code QR embarqué. Vide ou <code>0</code> pour désactiver.';
 $lang['showexportbutton']      = 'Afficher le bouton « Exporter en PDF » (seulement pour les thèmes validés et prenant en charge cette fonctionnalité)';
+$lang['showcitation']          = 'Afficher la citation en fin de fichier';

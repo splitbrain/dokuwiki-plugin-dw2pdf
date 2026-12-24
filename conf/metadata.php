@@ -14,5 +14,6 @@ $meta['output']           = array('multichoice', '_choices' => array('browser', 
 $meta['usecache']         = array('onoff');
 $meta['fetchsize']        = array('numeric');
 $meta['usestyles']        = array('string');
-$meta['qrcodescale']       = array('string', '_pattern' => '/^(|\d+(\.\d+)?)$/');
+$meta['qrcodescale']      = array('string', '_pattern' => '/^(|\d+(\.\d+)?)$/');
 $meta['showexportbutton'] = array('onoff');
+$meta['showcitation']     = array('onoff');

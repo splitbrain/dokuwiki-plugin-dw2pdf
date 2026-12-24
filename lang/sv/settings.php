@@ -23,3 +23,4 @@ $lang['usecache']              = 'Skall PDF-filerna cachas? Inbäddade bilder ko
 $lang['usestyles']             = 'Du kan specificera en kommaseparerad lista på de plugin som <code>style.css</code> eller <code>screen.css</code> skall använda för PDF-generering. Normalt används bara <code>print.css</code> och <code>pdf.css</code>.';
 $lang['qrcodescale']           = 'Storleksskalning av inbäddad QR-kod. Rensa eller ange <code>0</code> för att inaktivera.';
 $lang['showexportbutton']      = 'Visa PDF-exportknapp (bara när det stöds av ditt templat)';
+$lang['showcitation']          = 'Visa källhänvisning i slutet av filen';

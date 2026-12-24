@@ -28,3 +28,4 @@ $lang['usecache']              = 'Moeten PDF\'s gebufferd worden? Ingebedde afbe
 $lang['usestyles']             = 'Je kunt een komma gescheiden lijst van plugins opgeven waarvan de  <code>style.css</code> of <code>screen.css</code> moeten worden gebruikt bij het genereren van de PDF. Standaard worden alleen <code>print.css</code> en <code>pdf.css</code> gebruikt.';
 $lang['qrcodescale']           = 'Afmetingen schalen van een ingebedde QR code. Leeg of <code>0</code> om uit te schakelen.';
 $lang['showexportbutton']      = 'PDF export knop weergeven (alleen als je template dat ondersteund)';
+$lang['showcitation']          = 'Bronvermelding tonen aan het einde van het bestand';

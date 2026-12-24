@@ -25,3 +25,4 @@ $lang['output_o_file']         = 'Datei herunterladen';
 $lang['usecache']              = 'Sollen PDFs zwischengespeichert werden? Eingebettete Grafiken werden dann nicht hinsichtlich ihrer Zugriffsberechtigungen geprüft (sicherheitskritische Option). ';
 $lang['usestyles']             = 'Hier können komma-separiert Plugins angegeben werden, von denen die <code>style.css</code> oder <code>screen.css</code> für die PDF-Generierung verwendet werden sollen. Als Standard wird nur <code>print.css</code> und <code>pdf.css</code> verwendet.';
 $lang['showexportbutton']      = 'Zeige PDF Export Button (nur wenn vom Template unterstützt)';
+$lang['showcitation']          = 'Quellenangabe am Ende der Datei anzeigen';
